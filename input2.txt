@@ -1,0 +1,5 @@
+pedido supermercado {
+azucar:4:200;
+yerba:2:1500;
+arroz:3:400;
+}

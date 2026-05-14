@@ -1,0 +1,5 @@
+pedido compra {
+pan:2:300;
+leche:1:500;
+azucar:4:200;
+}

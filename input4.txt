@@ -1,0 +1,4 @@
+//incorrecto
+compra {
+pan:2:300;
+}
